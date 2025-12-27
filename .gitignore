@@ -1,0 +1,42 @@
+# Gradle
+.gradle/
+build/
+*.apk
+*.aar
+
+# Local configuration file
+local.properties
+
+# Android Studio
+.idea/
+.classpath
+.project
+.settings/
+*.iml
+*.iws
+*.ipr
+*.class
+*.jar
+*.war
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+.externalNativeBuild/
+.cxx/
+
+# Editor
+.vscode/
+.sublime-text
+
+# Kotlin
+*.kexe
+*.kt.bak
+
+# Testing
+.junit
+
+# IDE files
+.ackage/
